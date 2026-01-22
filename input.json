@@ -1,0 +1,6 @@
+{
+    "txHash": 12345,
+    "recipient": 67890,
+    "amount": 100,
+    "proof": 42
+}
